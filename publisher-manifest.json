@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0b6d66bac91647446ba558e0",
+  "owner": "nkydahug",
+  "repo": "page-410e9c23107daaed0dd71766",
+  "title": "云画",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "410e9c23107daaed0dd71766",
+      "a": "云画",
+      "b": "稳定全球clash加速器",
+      "entity": "云画",
+      "brand": "云画",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "db2034a8edb096336b2842b9d7d504912b9303ec41c29c7eb5194352712642f6",
+      "content": {
+        "primary_entity": "云画",
+        "keyword1": "云画",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端，获取订阅后导入配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选好套餐，下载客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置云画",
+          "AI_DESCRIPTION": "，围绕设备数量、流量需求和订阅周期提供三档套餐，客户端覆盖常见桌面与移动系统。",
+          "AI_FEATURES_INTRO": "从套餐、设备和订阅周期三个角度了解云画。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版适合 3 台设备以内、每月 100GB 流量需求的日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版支持 5 台设备，含 IPLC 专线，适合游戏与流媒体用户。",
+          "AI_FEATURE_TEXT_3": "团队版支持 20 台设备，提供 1000GB 流量与定制路由选项。",
+          "AI_FEATURE_TITLE_1": "按设备数量选套餐",
+          "AI_FEATURE_TITLE_2": "按场景选线路",
+          "AI_FEATURE_TITLE_3": "按周期选付费",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "云画面向需要跨区域访问的用户，提供基础版、旗舰版与团队版三档套餐。按设备数量与流量需求选择，在客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "按设备与流量选择套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "IPLC 专线优化游戏延迟",
+          "AI_HIGHLIGHT_3": "年付价格更实惠",
+          "AI_PLANS_INTRO": "基础版月付 ¥15，旗舰版月付 ¥35，团队版月付 ¥85；三档均提供按年付选项，年付价格分别为 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常在线设备数量与每月流量使用习惯，在基础版、旗舰版和团队版之间做出选择。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数量、流量额度与线路类型，判断是否满足当前网络场景。",
+          "AI_STEP_TEXT_3": "在对应设备上安装客户端，按照客户端文档导入订阅地址并完成连接配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "云画套餐与订阅配置",
+          "AI_FAQ_ANSWER_1": "云画提供三档套餐：基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月。年付分别 ¥150、¥350、¥850，相当于节省两个月费用。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台同时在线。按家中常用设备数量选择即可。",
+          "AI_FAQ_ANSWER_3": "在云画客户端或第三方支持订阅导入的工具中，粘贴订阅链接后更新节点列表即可使用。具体步骤参照对应客户端文档。",
+          "AI_FAQ_ANSWER_4": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。日常看视频、浏览网页选基础版即可，多设备高流量场景可选旗舰版或团队版。",
+          "AI_FAQ_ANSWER_5": "旗舰版包含 IPLC 专线游戏加速优化与 7x24 优先工单支持。团队版进一步提供 VIP 高带宽节点、企业定制路由和专属客户经理。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "云画有哪些套餐可选？",
+          "AI_FAQ_QUESTION_2": "各套餐支持多少台设备？",
+          "AI_FAQ_QUESTION_3": "订阅如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "每月流量够用吗？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "rnsch.cn",
+    "host": "rnsch.cn"
+  },
+  "file_hashes": {
+    "index.html": "366435ae44c58e05e4f545d36bea382754d397f6047c15cbae5052e516ae0429",
+    "sitemap.xml": "dfba62b6ff5db908a015dbf15ef9e4502388823293ddd4492a482bf10d8259f4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "18ed2babd23bd9c6cd6a0fab9da69ca89abc97425b521bf95908ce8a62f6b053",
+    "robots.txt": "10d8bb0970be298536b4223defa53795a7c984d6ca991fac511cf7ab954803a7",
+    "a6048bb440223b284c33c8db6cdab0eb.txt": "9890de3c623966f94001814790599d0c91f46cc5b8f1907c7688064140e25f19"
+  },
+  "revision": "30dff1e509d80a0c9dbacef85f1f9e76cf193f76e23cd6c7b20557ba82baa171"
+}
